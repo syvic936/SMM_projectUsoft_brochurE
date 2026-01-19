@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usoft - Votre Visibilité, Notre Expertise | Social Media Management Bénin</title>
+    <meta name="description" content="Usoft transforme votre présence digitale en machine à clients. Gestion professionnelle d'Instagram, Facebook et TikTok dès 15 000 XOF/mois.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            overflow-x: hidden;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            letter-spacing: -1px;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+        
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+            color: white;
+            padding: 120px 20px 80px;
+            text-align: center;
+            margin-top: 60px;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            animation: fadeInUp 0.8s ease;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+        
+        .btn {
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        .btn-primary {
+            background: #f97316;
+            color: white;
+            box-shadow: 0 4px 15px rgba(249, 115, 22, 0.4);
+        }
+        
+        .btn-primary:hover {
+            background: #ea580c;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(249, 115, 22, 0.5);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+        
+        .btn-secondary:hover {
+            background: white;
+            color: #2563eb;
+        }
+        
+        .badges {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+        
+        .badge {
+            background: rgba(255,255,255,0.2);
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            backdrop-filter: blur(10px);
+        }
+        
+        /* Sections */
+        section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #1f2937;
+        }
+        
+        /* Problems Section */
+        .problems {
+            background: #f9fafb;
+        }
+        
+        .problems-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .problem-item {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            transition: transform 0.3s;
+        }
+        
+        .problem-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .problem-icon {
+            font-size: 2rem;
+            flex-shrink: 0;
+        }
+        
+        .transition-text {
+            text-align: center;
+            font-size: 1.3rem;
+            color: #2563eb;
+            font-weight: 600;
+            margin-top: 2rem;
+        }
+        
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            border-top: 4px solid #2563eb;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #1f2937;
+        }
+        
+        .service-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .service-card li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        
+        .service-card li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #10b981;
+            font-weight: bold;
+        }
+        
+        .price-badge {
+            text-align: center;
+            margin-top: 2rem;
+            padding: 1rem;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        /* Sectors Section */
+        .sectors {
+            background: #f9fafb;
+        }
+        
+        .sectors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .sector-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+        }
+        
+        .sector-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+        
+        .sector-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .sector-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .sector-card p {
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+        
+        /* Process Section */
+        .process-timeline {
+            position: relative;
+            padding-left: 50px;
+        }
+        
+        .process-step {
+            margin-bottom: 3rem;
+            position: relative;
+        }
+        
+        .step-number {
+            position: absolute;
+            left: -50px;
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+        }
+        
+        .process-step h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            color: #1f2937;
+        }
+        
+        .step-icon {
+            margin-right: 0.5rem;
+        }
+        
+        .step-description {
+            color: #6b7280;
+            margin-bottom: 1rem;
+        }
+        
+        .step-details {
+            list-style: none;
+            padding-left: 1rem;
+        }
+        
+        .step-details li {
+            padding: 0.3rem 0;
+            color: #4b5563;
+        }
+        
+        /* Results Section */
+        .results {
+            background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+            color: white;
+        }
+        
+        .results .section-title {
+            color: white;
+        }
+        
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .result-card {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .result-number {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        .result-label {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+        
+        .disclaimer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.85rem;
+            opacity: 0.8;
+        }
+        
+        /* Pricing Section */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .pricing-card {
+            background: white;
+            border-radius: 20px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+            transition: all 0.3s;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+        
+        .popular-badge {
+            position: absolute;
+            top: -15px;
+            right: 20px;
+            background: #f97316;
+            color: white;
+            padding: 5px 20px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+        
+        .pricing-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #1f2937;
+        }
+        
+        .price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #2563eb;
+            margin-bottom: 1rem;
+        }
+        
+        .price-period {
+            font-size: 1rem;
+            color: #6b7280;
+        }
+        
+        .pricing-features {
+            list-style: none;
+            margin: 2rem 0;
+        }
+        
+        .pricing-features li {
+            padding: 0.7rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        
+        .pricing-features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #10b981;
+            font-weight: bold;
+        }
+        
+        .target-audience {
+            background: #f9fafb;
+            padding: 1rem;
+            border-radius: 10px;
+            margin: 1.5rem 0;
+            font-size: 0.9rem;
+            color: #4b5563;
+        }
+        
+        .pricing-note {
+            text-align: center;
+            margin-top: 2rem;
+            padding: 1rem;
+            background: #f0fdf4;
+            border-radius: 10px;
+            color: #166534;
+        }
+        
+        /* FAQ Section */
+        .faq {
+            background: #f9fafb;
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background: white;
+            margin-bottom: 1rem;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+        
+        .faq-question:hover {
+            background: #f9fafb;
+        }
+        
+        .faq-icon {
+            font-size: 1.5rem;
+            transition: transform 0.3s;
+        }
+        
+        .faq-answer {
+            padding: 0 1.5rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s;
+            color: #4b5563;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: 0 1.5rem 1.5rem;
+            max-height: 500px;
+        }
+        
+        .faq-item.active .faq-icon {
+            transform: rotate(45deg);
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-section p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+        
+        .cta-form {
+            max-width: 600px;
+            margin: 2rem auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #1f2937;
+            font-weight: 600;
+        }
+        
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border 0.3s;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #2563eb;
+        }
+        
+        .form-reassurance {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 1rem;
+            font-size: 0.85rem;
+            color: #6b7280;
+            flex-wrap: wrap;
+        }
+        
+        .reassurance-item {
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+        
+        /* WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+            cursor: pointer;
+            transition: all 0.3s;
+            z-index: 1000;
+            text-decoration: none;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(37, 211, 102, 0.7);
+        }
+        
+        /* Footer */
+        footer {
+            background: #1f2937;
+            color: white;
+            padding: 60px 20px 20px;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-column h4 {
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column a {
+            color: #d1d5db;
+            text-decoration: none;
+            display: block;
+            padding: 0.3rem 0;
+            transition: color 0.3s;
+        }
+        
+        .footer-column a:hover {
+            color: #3b82f6;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: #374151;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background: #3b82f6;
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #374151;
+            color: #9ca3af;
+        }
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .process-timeline {
+                padding-left: 30px;
+            }
+            
+            .step-number {
+                left: -30px;
+                width: 30px;
+                height: 30px;
+                font-size: 0.9rem;
+            }
+            
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">Usoft</div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#tarifs">Tarifs</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Transformez votre présence digitale<br>en machine à clients</h1>
+        <p>Usoft gère vos réseaux sociaux (Instagram, Facebook, TikTok) pendant que vous développez votre business. Accompagnement personnalisé pour entrepreneurs et PME au Bénin.</p>
+        <div class="cta-buttons">
+            <a href="#contact" class="btn btn-primary">Obtenir mon diagnostic gratuit 🚀</a>
+            <a href="#services" class="btn btn-secondary">Découvrir nos services</a>
+        </div>
+        <div class="badges">
+            <div class="badge">💰 Dès 15 000 XOF/mois</div>
+            <div class="badge">✅ Sans engagement</div>
+            <div class="badge">📈 Résultats mesurables</div>
+        </div>
+    </section>
+
+    <!-- Problems Section -->
+    <section class="problems">
+        <h2 class="section-title">Vous reconnaissez-vous dans ces situations ?</h2>
+        <div class="problems-grid">
+            <div class="problem-item">
+                <div class="problem-icon">⏰</div>
+                <div>
+                    <h3>Manque de temps</h3>
+                    <p>Vous n'avez pas le temps de gérer vos réseaux sociaux au quotidien</p>
+                </div>
+            </div>
+            <div class="problem-item">
+                <div class="problem-icon">📉</div>
+                <div>
+                    <h3>Faible engagement</h3>
+                    <p>Vos publications ne génèrent ni likes, ni commentaires, ni ventes</p>
+                </div>
+            </div>
+            <div class="problem-item">
+                <div class="problem-icon">❓</div>
+                <div>
+                    <h3>Contenu incertain</h3>
+                    <p>Vous ne savez pas quel contenu créer pour attirer votre audience</p>
+                </div>
+            </div>
+            <div class="problem-item">
+                <div class="problem-icon">👻</div>
+                <div>
+                    <h3>Invisibilité</h3>
+                    <p>Vous êtes invisible face à vos concurrents qui dominent en ligne</p>
+                </div>
+            </div>
+            <div class="problem-item">
+                <div class="problem-icon">🔄</div>
+                <div>
+                    <h3>Efforts sans résultats</h3>
+                    <p>Vous avez essayé seul(e) mais sans obtenir de résultats concrets</p>
+                </div>
+            </div>
+        </div>
+        <p class="transition-text">Et si quelqu'un gérait tout ça pour vous, pendant que vous vous concentrez sur votre cœur de métier ?</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2 class="section-title">Comment Usoft booste votre visibilité</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🎯</div>
+                <h3>Stratégie Sur-Mesure</h3>
+                <ul>
+                    <li>Analyse de votre marché et concurrence</li>
+                    <li>Définition de vos personas et objectifs</li>
+                    <li>Calendrier éditorial personnalisé</li>
+                    <li>Choix des plateformes adaptées</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🎨</div>
+                <h3>Création de Contenu</h3>
+                <ul>
+                    <li>Visuels professionnels (Canva Pro)</li>
+                    <li>Vidéos courtes engageantes (Reels, TikToks)</li>
+                    <li>Copies optimisées pour conversion</li>
+                    <li>Stories quotidiennes captivantes</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📈</div>
+                <h3>Gestion & Croissance</h3>
+                <ul>
+                    <li>Publication régulière (4-5 posts/semaine)</li>
+                    <li>Gestion des commentaires et messages</li>
+                    <li>Analyse des performances mensuelles</li>
+                    <li>Ajustements stratégiques continus</li>
+                </ul>
+            </div>
+        </div>
+        <div class="price-badge">✨ Tout ça à partir de 15 000 XOF/mois</div>
+    </section>
+
+    <!-- Sectors Section -->
+    <section class="sectors">
+        <h2 class="section-title">Qui accompagnons-nous ?</h2>
+        <div class="sectors-grid">
+            <div class="sector-card">
+                <div class="sector-icon">🏥</div>
+                <h3>Santé & Bien-être</h3>
+                <p>Compléments alimentaires, salons de beauté</p>
+            </div>
+            <div class="sector-card">
+                <div class="sector-icon">💼</div>
+                <h3>Services professionnels</h3>
+                <p>Coaching, consulting, formation</p>
+            </div>
+            <div class="sector-card">
+                <div class="sector-icon">✂️</div>
+                <h3>Beauté & Coiffure</h3>
+                <p>Instituts, salons, produits capillaires</p>
+            </div>
+            <div class="sector-card">
+                <div class="sector-icon">🛍️</div>
+                <h3>Commerce & Retail</h3>
+                <p>Boutiques, e-commerce, produits locaux</p>
+            </div>
+            <div class="sector-card">
+                <div class="sector-icon">🎓</div>
+                <h3>Éducation & Formation</h3>
+                <p>Écoles privées, centres de formation</p>
+            </div>
+            <div class="sector-card">
+                <div class="sector-icon">🏢</div>
+                <h3>Entreprises locales</h3>
+                <p>PME, artisans, prestataires de services</p>
+            </div>
+        </div>
+        <p style="text-align: center; margin-top: 2rem; font-size: 1.1rem; color: #4b5563;">
+            Quel que soit votre secteur, nous avons une stratégie adaptée à vos objectifs.
+        </p>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process">
+        <h2 class="section-title">Votre succès en 4 étapes simples</h2>
+        <div class="process-timeline">
+            <div class="process-step">
+                <div class="step-number">1</div>
+                <h3><span class="step-icon">📞</span> Diagnostic gratuit (Jour 1)</h3>
+                <p class="step-description">Entretien de 30 minutes pour comprendre vos besoins</p>
+                <ul class="step-details">
+                    <li>• Choix des plateformes prioritaires</li>
+                    <li>• Calendrier éditorial mensuel</li>
+                    <li>• Types de contenus adaptés</li>
+                </ul>
+            </div>
+            <div class="process-step">
+                <div class="step-number">3</div>
+                <h3><span class="step-icon">🚀</span> Lancement & Création (Semaine 1)</h3>
+                <p class="step-description">Mise en place et premiers contenus</p>
+                <ul class="step-details">
+                    <li>• Création/optimisation de vos comptes</li>
+                    <li>• Session photo/vidéo</li>
+                    <li>• Programmation de 2 semaines de contenus</li>
+                </ul>
+            </div>
+            <div class="process-step">
+                <div class="step-number">4</div>
+                <h3><span class="step-icon">📈</span> Gestion continue & Optimisation</h3>
+                <p class="step-description">Suivi et amélioration permanente</p>
+                <ul class="step-details">
+                    <li>• Publications régulières (4-5/semaine)</li>
+                    <li>• Engagement communauté</li>
+                    <li>• Rapports mensuels</li>
+                    <li>• Ajustements stratégiques</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results">
+        <h2 class="section-title">Les résultats que vous pouvez attendre</h2>
+        <div class="results-grid">
+            <div class="result-card">
+                <div class="result-number">+150-300</div>
+                <div class="result-label">Followers/mois</div>
+            </div>
+            <div class="result-card">
+                <div class="result-number">15-30</div>
+                <div class="result-label">Ventes/mois</div>
+            </div>
+            <div class="result-card">
+                <div class="result-number">&gt;3.5%</div>
+                <div class="result-label">Taux d'engagement</div>
+            </div>
+            <div class="result-card">
+                <div class="result-number">10-20</div>
+                <div class="result-label">Messages qualifiés/semaine</div>
+            </div>
+        </div>
+        <p class="disclaimer">Résultats indicatifs basés sur nos accompagnements passés. Les performances varient selon les secteurs.</p>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="tarifs">
+        <h2 class="section-title">Un accompagnement accessible à tous</h2>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>FORMULE ESSENTIELLE</h3>
+                <div class="price">15 000 <span class="price-period">XOF/mois</span></div>
+                <ul class="pricing-features">
+                    <li>1 plateforme au choix</li>
+                    <li>3 publications/semaine</li>
+                    <li>Création de contenu (visuels + textes)</li>
+                    <li>Gestion des commentaires</li>
+                    <li>Rapport mensuel</li>
+                </ul>
+                <div class="target-audience">🎯 <strong>Parfait pour :</strong> Débutants, petits budgets</div>
+                <a href="#contact" class="btn btn-primary" style="width: 100%; text-align: center;">Démarrer maintenant</a>
+            </div>
+            <div class="pricing-card">
+                <div class="popular-badge">⭐ POPULAIRE</div>
+                <h3>FORMULE PERFORMANCE</h3>
+                <div class="price">25 000 <span class="price-period">XOF/mois</span></div>
+                <ul class="pricing-features">
+                    <li>2 plateformes</li>
+                    <li>4-5 publications/semaine</li>
+                    <li>Contenu avancé (visuels + vidéos)</li>
+                    <li>Stories quotidiennes</li>
+                    <li>Gestion complète des messages</li>
+                    <li>Rapport mensuel détaillé</li>
+                    <li>1 appel stratégique/mois</li>
+                </ul>
+                <div class="target-audience">🎯 <strong>Parfait pour :</strong> Entreprises en croissance</div>
+                <a href="#contact" class="btn btn-primary" style="width: 100%; text-align: center;">Choisir Performance</a>
+            </div>
+            <div class="pricing-card">
+                <h3>FORMULE PREMIUM</h3>
+                <div class="price">Sur devis <span class="price-period">dès 50 000 XOF/mois</span></div>
+                <ul class="pricing-features">
+                    <li>Toutes les plateformes</li>
+                    <li>Publications quotidiennes</li>
+                    <li>Gestion publicitaire (Ads)</li>
+                    <li>Shooting photo/vidéo mensuel</li>
+                    <li>Collaboration micro-influenceurs</li>
+                    <li>Suivi hebdomadaire personnalisé</li>
+                    <li>Stratégie de croissance agressive</li>
+                </ul>
+                <div class="target-audience">🎯 <strong>Parfait pour :</strong> Entreprises ambitieuses</div>
+                <a href="#contact" class="btn btn-primary" style="width: 100%; text-align: center;">Demander un devis</a>
+            </div>
+        </div>
+        <div class="pricing-note">💡 Paiement flexible : mensuel sans engagement. Vous pouvez arrêter à tout moment.</div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <h2 class="section-title">Vos questions, nos réponses</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>❓ Pourquoi choisir Usoft plutôt qu'un autre social media manager ?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Nous sommes spécialisés dans les marchés locaux béninois et africains. Nous comprenons vos défis spécifiques (audience mixte, budget limité, besoin de résultats rapides). Nos stratégies sont adaptées à votre réalité, pas copiées-collées d'Europe ou d'Amérique.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>❓ Dois-je créer mes propres photos et vidéos ?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Idéalement, vous nous fournissez du contenu brut (photos smartphone, courtes vidéos). Nous nous chargeons de l'édition professionnelle. Si besoin, nous vous guidons sur comment créer du contenu de qualité avec votre smartphone.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>❓ Combien de temps avant de voir des résultats ?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Les premiers résultats (croissance de followers, engagement) apparaissent dès le 1er mois. Les conversions en ventes démarrent généralement entre le 2e et 3e mois, une fois votre communauté établie.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>❓ Puis-je arrêter l'accompagnement à tout moment ?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Oui, absolument. Aucun engagement de durée. Vous payez mois par mois et pouvez arrêter quand vous voulez avec un simple préavis.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>❓ Combien de temps devrai-je consacrer à mes réseaux ?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Minimum ! Nous gérons 90% du travail. Vous devrez juste : (1) Nous fournir du contenu brut, (2) Valider les publications si vous le souhaitez, (3) Répondre aux messages urgents. Total : 1-2h/semaine maximum.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>❓ Gérez-vous aussi les publicités payantes (Facebook Ads) ?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Oui, dans la formule Premium. Pour les formules Essentielle et Performance, nous optimisons votre croissance organique (gratuite). Si vous souhaitez ajouter de la publicité payante, nous pouvons en discuter.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="cta-section">
+        <h2>Prêt(e) à transformer votre présence digitale ?</h2>
+        <p>Obtenez votre diagnostic gratuit et découvrez comment Usoft peut booster votre visibilité dès aujourd'hui.</p>
+        <div class="cta-form">
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Nom complet</label>
+                    <input type="text" id="name" required placeholder="Votre nom et prénom">
+                </div>
+                <div class="form-group">
+                    <label for="whatsapp">Numéro WhatsApp</label>
+                    <input type="tel" id="whatsapp" required placeholder="+229 XX XX XX XX">
+                </div>
+                <div class="form-group">
+                    <label for="sector">Secteur d'activité</label>
+                    <select id="sector" required>
+                        <option value="">Choisissez votre secteur</option>
+                        <option value="sante">Santé & Bien-être</option>
+                        <option value="services">Services professionnels</option>
+                        <option value="beaute">Beauté & Coiffure</option>
+                        <option value="commerce">Commerce & Retail</option>
+                        <option value="education">Éducation & Formation</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Obtenir mon diagnostic gratuit 🚀</button>
+            </form>
+            <div class="form-reassurance">
+                <div class="reassurance-item">✅ Sans engagement</div>
+                <div class="reassurance-item">✅ Réponse sous 24h</div>
+                <div class="reassurance-item">✅ 100% confidentiel</div>
+            </div>
+        </div>
+        <p style="margin-top: 2rem; font-size: 1.2rem;">Ou discutons directement sur WhatsApp 👇</p>
+        <a href="https://wa.me/2290162928209?text=Bonjour%20Usoft,%20je%20souhaite%20obtenir%20mon%20diagnostic%20gratuit" class="btn btn-secondary" style="margin-top: 1rem;">💬 WhatsApp maintenant</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Usoft</h4>
+                <p style="margin-top: 1rem; color: #d1d5db;">Votre visibilité, notre expertise.</p>
+                <p style="margin-top: 1rem; color: #d1d5db;">Transformons ensemble votre présence digitale en machine à clients.</p>
+                <div class="social-links">
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="Facebook">📘</a>
+                    <a href="#" title="TikTok">🎵</a>
+                    <a href="#" title="LinkedIn">💼</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Gestion Instagram</a></li>
+                    <li><a href="#services">Gestion Facebook</a></li>
+                    <li><a href="#services">Gestion TikTok</a></li>
+                    <li><a href="#services">Stratégie digitale</a></li>
+                    <li><a href="#services">Création de contenu</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Liens rapides</h4>
+                <ul>
+                    <li><a href="#tarifs">Nos tarifs</a></li>
+                    <li><a href="#process">Comment ça marche</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <p style="color: #d1d5db; margin: 0.5rem 0;">📍 Cotonou, Bénin</p>
+                <p style="color: #d1d5db; margin: 0.5rem 0;">📞 +229 01 62 92 82 09</p>
+                <p style="color: #d1d5db; margin: 0.5rem 0;">💬 WhatsApp: +229 01 62 92 82 09</p>
+                <p style="color: #d1d5db; margin: 0.5rem 0;">📧 contact@usoft.bj</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Usoft - Tous droits réservés | Social Media Management Bénin</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/2290162928209?text=Bonjour%20Usoft,%20j'ai%20une%20question" class="whatsapp-float" title="WhatsApp">💬</a>
+
+    <!-- JavaScript -->
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                const isActive = faqItem.classList.contains('active');
+                
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                });
+                
+                if (!isActive) {
+                    faqItem.classList.add('active');
+                }
+            });
+        });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form Submit
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const whatsapp = document.getElementById('whatsapp').value;
+            const sector = document.getElementById('sector').value;
+            
+            const message = `Bonjour Usoft, je souhaite obtenir mon diagnostic gratuit.%0A%0ANom: ${name}%0AWhatsApp: ${whatsapp}%0ASecteur: ${sector}`;
+            const whatsappURL = `https://wa.me/2290162928209?text=${message}`;
+            
+            window.open(whatsappURL, '_blank');
+        });
+
+        // Animation on Scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card, .sector-card, .pricing-card, .problem-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
